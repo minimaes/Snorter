@@ -1,4 +1,4 @@
-# Notion-and-Google-Calendar-2-Way-Sync
+# Eurorack
 2 Way Sync Between a Notion Database and Google Calendar
 
 UPDATE: There seems to be some stuff broken when Notion updated their API again. I'm not going to be able to fix this until the school year is over due to classes but it will be fixed.
